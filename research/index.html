@@ -1,0 +1,635 @@
+<!DOCTYPE html><html lang="en-us" >
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+
+  <meta name="generator" content="Wowchemy 5.0.0-beta.2 for Hugo">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <meta name="author" content="Tom Emery">
+
+
+
+
+
+
+  <meta name="description" content="Tom Emery&#x27;s research on families, care, population networks and inequality, using linked Dutch population data and computational methods.">
+
+
+  <link rel="alternate" hreflang="en-us" href="https://tomemery.eu/research/">
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+
+
+
+  <meta name="theme-color" content="#0e1b2c">
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha256-FMvZuGapsJLjouA6k7Eo2lusoAX9i0ShlWFG6qt7SLc=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha256-Vzbj7sDDS/woiFS3uNKo8eIuni59rjyNGtXfstRzStA=" crossorigin="anonymous" media="print" onload="this.media='all'">
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.2.2/lazysizes.min.js" integrity="sha512-TmDwFLhg3UA4ZG0Eb4MIyT1O1Mb+Oww5kFG0uHqXsdbyZz9DcvYQhKpGgNkamAI6h2lGGZq2X8ftOJvF/XjTUg==" crossorigin="anonymous" async></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Roboto+Mono&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Roboto+Mono&display=swap" media="print" onload="this.media='all'">
+
+
+
+
+
+
+
+
+
+  <link rel="stylesheet" href="/css/wowchemy.43d3c96e828e85b0b0be4980653cbf43.css">
+  <link rel="stylesheet" href="/css/custom.css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <link rel="manifest" href="/index.webmanifest">
+
+
+  <link rel="icon" type="image/png" href="/images/icon_hu2d3375faa29dee1f6594d59ffbc2e091_97843_32x32_fill_lanczos_center_2.png">
+  <link rel="apple-touch-icon" type="image/png" href="/images/icon_hu2d3375faa29dee1f6594d59ffbc2e091_97843_180x180_fill_lanczos_center_2.png">
+
+  <link rel="canonical" href="https://tomemery.eu/research/">
+
+
+
+
+
+
+
+
+
+
+
+  <meta property="twitter:card" content="summary">
+
+  <meta property="twitter:site" content="@DrTomEmery">
+  <meta property="twitter:creator" content="@DrTomEmery">
+
+  <meta property="og:site_name" content="Tom Emery">
+  <meta property="og:url" content="https://tomemery.eu/research/">
+  <meta property="og:title" content="Research | Tom Emery">
+  <meta property="og:description" content="Tom Emery&#x27;s research on families, care, population networks and inequality, using linked Dutch population data and computational methods."><meta property="og:image" content="https://tomemery.eu/project/macroscope/featured.png">
+  <meta property="twitter:image" content="https://tomemery.eu/project/macroscope/featured.png"><meta property="og:locale" content="en-us">
+
+
+      <meta property="article:published_time" content="2024-12-01T00:00:00&#43;00:00">
+
+    <meta property="article:modified_time" content="2024-12-01T00:00:00&#43;00:00">
+
+
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://tomemery.eu/research/",
+  "name": "Research",
+  "description": "Tom Emery's research on families, care, population networks and inequality, using linked Dutch population data and computational methods.",
+  "about": {
+    "@id": "https://tomemery.eu/#person"
+  },
+  "author": {
+    "@id": "https://tomemery.eu/#person"
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+  <title>Research | Tom Emery</title>
+
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper  ">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+
+
+
+
+
+
+
+
+  <script src="/js/wowchemy-init.min.0475bc389b7599ef6b1889ad17c11742.js"></script>
+
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h2>Search</h2>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+
+      </div>
+
+
+
+
+
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/">Tom Emery</a>
+    </div>
+
+
+
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+
+
+
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/">Tom Emery</a>
+    </div>
+
+
+
+
+    <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+
+      <ul class="navbar-nav d-md-inline-flex">
+        <li class="nav-item"><a class="nav-link" href="/research/"><span>Research</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/infrastructure/"><span>Infrastructure</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/publication/"><span>Publications</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/speaking/"><span>Speaking</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/about/"><span>About</span></a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="/#contact"><span>Contact</span></a></li>
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+
+
+
+
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://bsky.app/profile/drtomemery.bsky.social" data-toggle="tooltip" data-placement="bottom" title="Follow me on Bluesky" target="_blank" rel="noopener" aria-label="Follow me on Bluesky">
+              <i class="fab" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" width="1.125em" height="1em" fill="currentColor" style="vertical-align:-.125em" aria-hidden="true" focusable="false"><path d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3zM288 227.1C261.9 176.4 190.9 81.9 124.9 35.3C61.6-9.4 37.5-1.7 21.6 5.5C3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7c3.3-.5 6.6-.9 10-1.4c-3.3 .5-6.6 1-10 1.4C74.3 308.6-9.1 342.8 100.3 464.5C220.6 589.1 265.1 437.8 288 361.1c22.9 76.7 49.2 222.5 185.6 103.4c102.4-103.4 28.1-156-65.8-169.9c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3c64.1 7.1 133.6-15.1 153.2-80.7C566.9 194 576 75 576 58.4s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8C385.1 81.9 314.1 176.4 288 227.1z"/></svg></i>
+            </a>
+          </li>
+
+
+
+
+
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+
+
+
+
+
+
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body" id="main">
+<main class="te-page"><div class="container"><div class="te-prose">
+
+<h1>Research</h1>
+<p class="te-lede">My research asks how the people around us (family, colleagues, wider networks) shape opportunities and inequality. I study this with linked surveys and administrative records that cover whole populations, and with methods from network science and machine learning.</p>
+
+<h2 id="families">Families, care and inequality</h2>
+<p>How do family relationships and childcare arrangements create or constrain opportunities? I examine care and employment across the life course, with particular attention to unequal access to support. Recent work shows that childcare inequality is about the stability of arrangements as well as their cost, and that wider family networks help predict which parents can rely on informal care.</p>
+<ul><li><a href="/publication/carestrategies/">Inequalities in early childcare strategies: Evidence from Dutch administrative data</a></li><li><a href="/publication/carenetworks/">Family Networks and Childcare Choices: A Predictive Machine Learning Approach</a></li><li><a href="/publication/birthturbulence/">The Critical Juncture of Childbirth: Periodic Turbulence in the Employment Trajectories of Mothers in Europe</a></li><li><a href="/publication/refamilialization/">Decentralization and Re-familialization in Informal Care: Adaptability and Inequalities in Social Care Policies in the Netherlands</a></li><li><a href="/publication/grandkidschina/">Grandparenthood in China and Western Europe. An analysis of CHARLS and SHARE</a></li><li><a href="/publication/pains/">The pains and reliefs of the transitions into and out of spousal caregiving</a></li></ul>
+<p>Related project: <a href="/project/ercstg/">Childcare Strategies (ERC Starting Grant)</a>.</p>
+
+<h2 id="networks">Population networks and social change</h2>
+<p>What becomes visible when we study relationships across a whole population? With collaborators, I use Dutch register data to build networks of family, household, school and workplace ties, and use them to study family structure, exposure to different social groups and the spread of infection.</p>
+<ul><li><a href="/publication/familyhouseholds/">Families, Households, Networks: Rethinking the Relational Structure of Families Through Large-Scale Network Data</a></li><li><a href="/publication/kithandkin/">Between kith and kin: Network centered measures of kinship</a></li><li><a href="/publication/netembeddings/">Embeddings of Nation-Level Social Networks</a></li><li><a href="/publication/colleaguenets/">Mapping spatial colleague connectivity patterns from individual-level registry data to inform regional pandemic interventions</a></li><li><a href="/publication/covidspread/">Assessing COVID-19 transmission through school and family networks using population-level registry data from the Netherlands</a></li><li><a href="/publication/networkseg/">Using a network of the whole population of the Netherlands to measure exposure to differing educational backgrounds</a></li></ul>
+<p>Related project: <a href="/project/macroscope/">Macroscope</a>.</p>
+
+<h2 id="methods">Methods and measurement</h2>
+<p>Good answers depend on good measurement. I work on survey design and data quality, comparative policy measurement and shared benchmarks for social science prediction.</p>
+<ul><li><a href="/publication/modeexperiment/">How do Modes of Data Collection Affect the Measurement of Demographic Key Indicators? Findings from a Three-Country Experiment Using the Generations and Gender Survey</a></li><li><a href="/publication/benchmarks/">The potential of benchmark challenges in the social sciences</a></li><li><a href="/publication/breakoffs/">Breakoffs in an hour-long, online survey</a></li><li><a href="/publication/modeeffects/">Does the Survey Mode Affect the Association Between Subjective Well-being and its Determinants?</a></li><li><a href="/publication/policymeasure/">Measuring policy entitlements at the micro-level. Maternity and parental leave in Europe</a></li></ul>
+<p>Related project: <a href="/project/deepfield/">ODISSEI Deepfield</a>.</p>
+
+<p class="mt-4"><a class="te-more" href="/publication/">All publications</a></p>
+<p><a class="te-more" href="mailto:tom@odissei-data.nl?subject=Research%20collaboration">Discuss a collaboration</a></p>
+
+</div></div></main>
+  </div>
+
+
+  <div class="page-footer">
+
+
+    <div class="container">
+      <footer class="site-footer">
+
+
+  <p class="powered-by">
+
+  </p>
+
+
+
+
+
+
+
+
+
+  <p class="powered-by">
+
+
+
+    Published with
+    <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Wowchemy</a>  —
+    the free, <a href="https://github.com/wowchemy/wowchemy-hugo-modules" target="_blank" rel="noopener">
+    open source</a> website builder that empowers creators.
+
+  </p>
+</footer>
+
+    </div>
+
+  </div>
+
+
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha256-yt2kYMy0w8AbtF89WXb2P1rfjcP/HTHLT7097U8Y5b8=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/instant.page/5.1.0/instantpage.min.js" integrity="sha512-1+qUtKoh9XZW7j+6LhRMAyOrgSQKenQ4mluTR+cvxXjP1Z54RxZuzstR/H9kgPXQsVB8IW7DMDFUJpzLjvhGSQ==" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+        <div class="search-hit-content">
+          <div class="search-hit-name">
+            <a href="{{relpermalink}}">{{title}}</a>
+            <div class="article-metadata search-hit-type">{{type}}</div>
+            <p class="search-hit-description">{{snippet}}</p>
+          </div>
+        </div>
+      </div>
+    </script>
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="/en/js/wowchemy.min.bfa293ad73f8f41ee4809286c8c7b3b5.js"></script>
+
+
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+</body>
+</html>

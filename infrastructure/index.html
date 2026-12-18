@@ -1,0 +1,673 @@
+<!DOCTYPE html><html lang="en-us" >
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+
+  <meta name="generator" content="Wowchemy 5.0.0-beta.2 for Hugo">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <meta name="author" content="Tom Emery">
+
+
+
+
+
+
+  <meta name="description" content="Tom Emery&#x27;s research infrastructure work: Executive Director of ODISSEI, PI of Macroscope, main applicant of ODISSEI Deepfield, and related projects.">
+
+
+  <link rel="alternate" hreflang="en-us" href="https://tomemery.eu/infrastructure/">
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+
+
+
+  <meta name="theme-color" content="#0e1b2c">
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha256-FMvZuGapsJLjouA6k7Eo2lusoAX9i0ShlWFG6qt7SLc=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha256-Vzbj7sDDS/woiFS3uNKo8eIuni59rjyNGtXfstRzStA=" crossorigin="anonymous" media="print" onload="this.media='all'">
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.2.2/lazysizes.min.js" integrity="sha512-TmDwFLhg3UA4ZG0Eb4MIyT1O1Mb+Oww5kFG0uHqXsdbyZz9DcvYQhKpGgNkamAI6h2lGGZq2X8ftOJvF/XjTUg==" crossorigin="anonymous" async></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Roboto+Mono&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Roboto+Mono&display=swap" media="print" onload="this.media='all'">
+
+
+
+
+
+
+
+
+
+  <link rel="stylesheet" href="/css/wowchemy.43d3c96e828e85b0b0be4980653cbf43.css">
+  <link rel="stylesheet" href="/css/custom.css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <link rel="manifest" href="/index.webmanifest">
+
+
+  <link rel="icon" type="image/png" href="/images/icon_hu2d3375faa29dee1f6594d59ffbc2e091_97843_32x32_fill_lanczos_center_2.png">
+  <link rel="apple-touch-icon" type="image/png" href="/images/icon_hu2d3375faa29dee1f6594d59ffbc2e091_97843_180x180_fill_lanczos_center_2.png">
+
+  <link rel="canonical" href="https://tomemery.eu/infrastructure/">
+
+
+
+
+
+
+
+
+
+
+
+  <meta property="twitter:card" content="summary">
+
+  <meta property="twitter:site" content="@DrTomEmery">
+  <meta property="twitter:creator" content="@DrTomEmery">
+
+  <meta property="og:site_name" content="Tom Emery">
+  <meta property="og:url" content="https://tomemery.eu/infrastructure/">
+  <meta property="og:title" content="Research infrastructure | Tom Emery">
+  <meta property="og:description" content="Tom Emery&#x27;s research infrastructure work: Executive Director of ODISSEI, PI of Macroscope, main applicant of ODISSEI Deepfield, and related projects."><meta property="og:image" content="https://tomemery.eu/project/macroscope/featured.png">
+  <meta property="twitter:image" content="https://tomemery.eu/project/macroscope/featured.png"><meta property="og:locale" content="en-us">
+
+
+      <meta property="article:published_time" content="2024-12-01T00:00:00&#43;00:00">
+
+    <meta property="article:modified_time" content="2024-12-01T00:00:00&#43;00:00">
+
+
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://tomemery.eu/infrastructure/",
+  "name": "Research infrastructure",
+  "description": "Tom Emery's research infrastructure work: Executive Director of ODISSEI, PI of Macroscope, main applicant of ODISSEI Deepfield, and related projects.",
+  "about": {
+    "@id": "https://tomemery.eu/#person"
+  },
+  "author": {
+    "@id": "https://tomemery.eu/#person"
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+  <title>Research infrastructure | Tom Emery</title>
+
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper  ">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+
+
+
+
+
+
+
+
+  <script src="/js/wowchemy-init.min.0475bc389b7599ef6b1889ad17c11742.js"></script>
+
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h2>Search</h2>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+
+      </div>
+
+
+
+
+
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/">Tom Emery</a>
+    </div>
+
+
+
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+
+
+
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/">Tom Emery</a>
+    </div>
+
+
+
+
+    <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+
+      <ul class="navbar-nav d-md-inline-flex">
+        <li class="nav-item"><a class="nav-link" href="/research/"><span>Research</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/infrastructure/"><span>Infrastructure</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/publication/"><span>Publications</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/speaking/"><span>Speaking</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="/about/"><span>About</span></a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="/#contact"><span>Contact</span></a></li>
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+
+
+
+
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://bsky.app/profile/drtomemery.bsky.social" data-toggle="tooltip" data-placement="bottom" title="Follow me on Bluesky" target="_blank" rel="noopener" aria-label="Follow me on Bluesky">
+              <i class="fab" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" width="1.125em" height="1em" fill="currentColor" style="vertical-align:-.125em" aria-hidden="true" focusable="false"><path d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3zM288 227.1C261.9 176.4 190.9 81.9 124.9 35.3C61.6-9.4 37.5-1.7 21.6 5.5C3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7c3.3-.5 6.6-.9 10-1.4c-3.3 .5-6.6 1-10 1.4C74.3 308.6-9.1 342.8 100.3 464.5C220.6 589.1 265.1 437.8 288 361.1c22.9 76.7 49.2 222.5 185.6 103.4c102.4-103.4 28.1-156-65.8-169.9c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3c64.1 7.1 133.6-15.1 153.2-80.7C566.9 194 576 75 576 58.4s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8C385.1 81.9 314.1 176.4 288 227.1z"/></svg></i>
+            </a>
+          </li>
+
+
+
+
+
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+
+
+
+
+
+
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body" id="main">
+<main class="te-page"><div class="container"><div class="te-prose">
+
+<h1>Infrastructure</h1>
+<p class="te-lede">The questions I care about need data that no single researcher can collect: linked records for whole populations, large panels, and secure computing to analyse them responsibly. A large part of my work is building and running that infrastructure for the social sciences.</p>
+
+<h2 id="odissei">ODISSEI</h2>
+<p><a href="https://odissei-data.nl/" rel="noopener">ODISSEI</a> (Open Data Infrastructure for Social Science and Economic Innovations) is the Dutch national research infrastructure for the social sciences. It gives researchers access to large-scale data, including linked administrative records at Statistics Netherlands, together with the secure computing and expertise needed to use them.</p>
+<p>I have worked at ODISSEI since 2016 and am now its Executive Director, responsible for the scientific and strategic development of the infrastructure and its international collaborations.</p>
+
+<h2>Flagship programmes</h2>
+<div class="te-grid"><article class="te-card te-flagship">
+  <div class="te-kicker">understanding unequal access to care</div>
+  <h3><a href="/project/ercstg/">Childcare Strategies</a></h3>
+  <ul class="te-meta"><li><b>Role:</b> Principal Investigator</li><li><b>Funding:</b> ERC Starting Grant</li><li><b>Status:</b> Running, 2022–2027</li></ul>
+  <p>My ERC-funded research examines how families organise childcare and how those arrangements relate to social inequality. It brings together linked data and network approaches to investigate the circumstances and relationships surrounding parents' choices.</p>
+  <a class="te-more" href="/project/ercstg/">Explore childcare research</a>
+</article><article class="te-card te-flagship">
+  <div class="te-kicker">building infrastructure to study social change</div>
+  <h3><a href="/project/macroscope/">Macroscope</a></h3>
+  <ul class="te-meta"><li><b>Role:</b> Principal Investigator, with two co-PIs</li><li><b>Funding:</b> NWO Large-Scale Research Infrastructure</li><li><b>Status:</b> In development; full operation planned for 2030</li></ul>
+  <p>Macroscope is a collaborative programme to connect social, cultural and digital data for research on societal change. As Principal Investigator, I work with partners across ODISSEI and CLARIAH to develop the infrastructure for studying these connections securely.</p>
+  <a class="te-more" href="/project/macroscope/">Explore Macroscope</a>
+</article><article class="te-card te-flagship">
+  <div class="te-kicker">making smaller groups visible in survey research</div>
+  <h3><a href="/project/deepfield/">ODISSEI Deepfield</a></h3>
+  <ul class="te-meta"><li><b>Role:</b> Main applicant</li><li><b>Funding:</b> NWO Large-Scale Research Infrastructure</li><li><b>Status:</b> Expansion programme, starting 2026</li></ul>
+  <p>Deepfield aims to expand the LISS panel from around 5,000 to 10,000 households. As main applicant, I work with partners to widen the scope for studying groups that are too small to analyse in current samples, and to strengthen connections between survey and administrative data.</p>
+  <a class="te-more" href="/project/deepfield/">Explore Deepfield</a>
+</article></div>
+
+<h2>Current projects</h2>
+<ul class="te-list">
+<li><h3><a href="/project/ai4social/">AI4SOCIAL+</a> <span class="te-status">Current</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Erasmus University Rotterdam team lead (coordinator: Barcelona Supercomputing Center)</li><li><b>Dates:</b> October 2026 – September 2029</li></ul><p>A Horizon Europe project preparing the social sciences and humanities for responsible use of AI within the European Open Science Cloud.</p></li>
+<li><h3><a href="/project/sshocnl/">SSHOC-NL</a> <span class="te-status">Current</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Through ODISSEI, in collaboration with CLARIAH</li><li><b>Dates:</b> 2024 – 2028</li></ul><p>Shared infrastructure for interdisciplinary social science and humanities research, funded by NWO's Large-Scale Research Infrastructure programme.</p></li>
+<li><h3><a href="/project/present/">PRESENT</a> <span class="te-status">Current</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Through the Pandemic and Disaster Preparedness Center, where I am Social Science Lead</li><li><b>Dates:</b> 2024 – 2028</li></ul><p>The medium-term effects of school closures during the COVID-19 pandemic, and which groups were most affected.</p></li>
+</ul>
+
+<h2>Appointments in the research infrastructure community</h2>
+<ul class="te-list">
+<li><h3><a href="/project/ipdln/">International Population Data Linkage Network (IPDLN)</a> <span class="te-status">2025–2026 term</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Co-director</li><li><b>Dates:</b> 2025 – 2026</li></ul><p>An international network for the exchange of methods and practice in population data linkage.</p></li>
+<li><h3><a href="https://www.ggp-i.org/">Generations and Gender Programme (GGP)</a> <span class="te-status te-done">Completed</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Programme Manager and Deputy Director</li><li><b>Dates:</b> 2013 – 2020</li></ul><p>A cross-national panel survey infrastructure on families and the life course. I co-authored its successful application to the ESFRI Roadmap.</p></li>
+</ul>
+
+<h2>Completed projects</h2>
+<ul class="te-list">
+<li><h3><a href="/project/sane/">SANE</a> <span class="te-status te-done">Completed</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Principal Investigator (PDI-SSH grant)</li><li><b>Dates:</b> 2022 – 2024</li></ul><p>Secure analysis environments on SURF infrastructure, built with SURF, ODISSEI and CLARIAH, which let data owners keep control of their data.</p></li>
+<li><h3><a href="https://odissei-data.nl/en/2020/04/large-investment-to-understand-social-change/">ODISSEI Large Roadmap Investment</a> <span class="te-status te-done">Completed</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Co-PI</li><li><b>Dates:</b> 2020 – 2024</li></ul><p>NWO investment in the ODISSEI infrastructure.</p></li>
+<li><h3><a href="/project/sshoc/">SSHOC</a> <span class="te-status te-done">Completed</span></h3>
+<ul class="te-meta"><li><b>Role:</b> Task lead: audio data collection in surveys; APIs for social policy data</li><li><b>Dates:</b> Horizon 2020</li></ul><p>Building the social sciences and humanities part of the European Open Science Cloud.</p></li>
+<li><h3><a href="/project/seriss/">SERISS</a> <span class="te-status te-done">Completed</span></h3>
+<ul class="te-meta"><li><b>Role:</b> GGP representative; GDPR implementation in survey infrastructures</li><li><b>Dates:</b> Horizon 2020</li></ul><p>Strengthening and harmonising European social science research infrastructures.</p></li>
+</ul>
+<p class="mt-4"><a class="te-more" href="/project/">Full project archive</a></p>
+
+</div></div></main>
+  </div>
+
+
+  <div class="page-footer">
+
+
+    <div class="container">
+      <footer class="site-footer">
+
+
+  <p class="powered-by">
+
+  </p>
+
+
+
+
+
+
+
+
+
+  <p class="powered-by">
+
+
+
+    Published with
+    <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Wowchemy</a>  —
+    the free, <a href="https://github.com/wowchemy/wowchemy-hugo-modules" target="_blank" rel="noopener">
+    open source</a> website builder that empowers creators.
+
+  </p>
+</footer>
+
+    </div>
+
+  </div>
+
+
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha256-yt2kYMy0w8AbtF89WXb2P1rfjcP/HTHLT7097U8Y5b8=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/instant.page/5.1.0/instantpage.min.js" integrity="sha512-1+qUtKoh9XZW7j+6LhRMAyOrgSQKenQ4mluTR+cvxXjP1Z54RxZuzstR/H9kgPXQsVB8IW7DMDFUJpzLjvhGSQ==" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+        <div class="search-hit-content">
+          <div class="search-hit-name">
+            <a href="{{relpermalink}}">{{title}}</a>
+            <div class="article-metadata search-hit-type">{{type}}</div>
+            <p class="search-hit-description">{{snippet}}</p>
+          </div>
+        </div>
+      </div>
+    </script>
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="/en/js/wowchemy.min.bfa293ad73f8f41ee4809286c8c7b3b5.js"></script>
+
+
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+</body>
+</html>
