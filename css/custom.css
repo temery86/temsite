@@ -1,5 +1,5 @@
 /* tomemery.eu: editorial design layer on top of Wowchemy 5.0 (Dec 2026)
-   Palette: ink navy, warm ivory, one copper accent. Type: Newsreader (headings) + Inter (text). */
+   Palette: ink navy, warm ivory, one copper accent. Type: Inter throughout. */
 :root {
   --te-ink: #0e1b2c;
   --te-ink-2: #172a42;
@@ -13,14 +13,13 @@
   --te-accent-light: #eaa37a;  /* 7.6:1 on ink */
   --te-on-dark: #d2d9e2;
   --te-on-dark-muted: #9fadbe;
-  --te-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --te-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 /* ---------- Global (applies to every page, including theme-generated ones) */
 body { font-family: var(--te-sans); color: var(--te-text); background: var(--te-paper); -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, h5, .article-title, .section-heading h1, .portrait-title h2, .navbar-brand, .card-title, .article-title a {
-  font-family: var(--te-serif); font-weight: 500; letter-spacing: -0.01em; color: var(--te-ink);
+  font-family: var(--te-sans); font-weight: 600; letter-spacing: -0.02em; color: var(--te-ink);
 }
 a { color: var(--te-accent); }
 a:hover { color: var(--te-accent-dark); }
@@ -64,7 +63,7 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 .te-section.te-soft { background: var(--te-paper-2); }
 .te-section-head { margin-bottom: 1.25rem; }
 .te-eyebrow { display: flex; align-items: center; gap: .75rem; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--te-muted); margin-bottom: 1rem; }
-.te-eyebrow span { font-family: var(--te-serif); font-style: italic; font-size: 1.05rem; letter-spacing: 0; text-transform: none; color: var(--te-accent); }
+.te-eyebrow span { font-family: var(--te-sans); font-weight: 600; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--te-accent); }
 .te-eyebrow::after { content: ""; width: 48px; height: 1px; background: currentColor; opacity: .5; }
 .te-section h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.1; margin: 0 0 1rem; max-width: 22ch; }
 .te-section h3 { font-size: 1.4rem; line-height: 1.25; margin: 0 0 .6rem; }
@@ -97,7 +96,7 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
               radial-gradient(700px 500px at 0% 100%, rgba(80, 120, 170, .18), transparent 60%), var(--te-ink); }
 .te-hero .te-name { font-size: .8rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--te-accent-light); margin-bottom: 1.25rem; }
 .te-hero h1 { font-size: clamp(2.6rem, 5.6vw, 4.6rem); line-height: 1.03; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 1.6rem; max-width: 13ch; }
-.te-hero h1 em { font-style: italic; color: var(--te-accent-light); }
+.te-hero h1 em { font-style: normal; color: var(--te-accent-light); }
 .te-hero .te-lede { font-size: 1.2rem; color: var(--te-on-dark); max-width: 34em; }
 .te-hero .te-role { color: var(--te-on-dark-muted); font-size: .95rem; margin: 1.5rem 0 2rem; }
 .te-hero .te-cv { display: inline-block; margin-top: .6rem; font-size: .92rem; font-weight: 500; }
@@ -111,7 +110,7 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 .te-evidence li:first-child a { padding-left: 0; }
 .te-evidence a:hover { background: rgba(255, 255, 255, .04); }
 .te-evidence .te-ev-label { display: block; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--te-accent-light); margin-bottom: .45rem; }
-.te-evidence strong { display: block; font-family: var(--te-serif); font-weight: 500; font-size: 1.5rem; color: #fff; line-height: 1.2; }
+.te-evidence strong { display: block; font-family: var(--te-sans); font-weight: 600; font-size: 1.5rem; color: #fff; line-height: 1.2; }
 .te-evidence span:last-child { color: var(--te-on-dark-muted); font-size: .92rem; }
 
 @media (max-width: 991.98px) {
@@ -135,7 +134,7 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 /* Research themes: numbered editorial columns */
 .te-themes { counter-reset: theme; }
 .te-themes .te-card { border-top: 2px solid var(--te-ink); padding-top: 1.25rem; counter-increment: theme; }
-.te-themes .te-card::before { content: "0" counter(theme); font-family: var(--te-serif); font-style: italic; color: var(--te-accent); font-size: 1.1rem; margin-bottom: .6rem; }
+.te-themes .te-card::before { content: "0" counter(theme); font-family: var(--te-sans); font-weight: 600; color: var(--te-accent); font-size: 1rem; margin-bottom: .6rem; }
 
 /* Flagship projects */
 .te-flagship { background: #fff; border: 1px solid var(--te-line); border-top: 3px solid var(--te-accent); padding: 1.75rem 1.75rem 1.5rem; transition: transform .2s ease, box-shadow .2s ease; }
@@ -164,7 +163,7 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 .te-dark .te-actions .te-more { margin-left: .6rem; margin-bottom: .6rem; }
 
 /* Contact */
-.te-email { font-family: var(--te-serif); font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: .5rem 0 1.5rem; word-break: break-word; }
+.te-email { font-family: var(--te-sans); font-weight: 500; letter-spacing: -0.01em; font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: .5rem 0 1.5rem; word-break: break-word; }
 .te-email a { color: var(--te-ink); text-decoration: underline; text-decoration-color: var(--te-accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .te-email a:hover { color: var(--te-accent); }
 .te-contact-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
