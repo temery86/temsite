@@ -1,16 +1,21 @@
 /* tomemery.eu: editorial design layer on top of Wowchemy 5.0 (Dec 2026)
-   Palette: ink navy, warm ivory, one copper accent. Type: Inter throughout. */
+   Palette: deep navy, soft white, restrained sea-glass green. Type: Inter throughout.
+   All colours live here; rules below only reference these variables. */
 :root {
-  --te-ink: #0e1b2c;
+  --te-ink: #0e1b2c;           /* deep navy: hero and dark sections */
   --te-ink-2: #172a42;
-  --te-text: #24313f;
-  --te-muted: #5a6573;
-  --te-paper: #fbf9f5;
-  --te-paper-2: #f3eee4;
-  --te-line: #e3dccf;
-  --te-accent: #a8461f;        /* 5.6:1 on ivory */
-  --te-accent-dark: #86361a;
-  --te-accent-light: #eaa37a;  /* 7.6:1 on ink */
+  --te-text: #24313f;          /* slate body text: 12.4:1 on soft white */
+  --te-muted: #5a6573;         /* 5.1:1 on pale sage */
+  --te-paper: #f7f8f6;         /* soft white page background */
+  --te-paper-2: #eaf0ed;       /* pale sage: alternating sections, subtle cards */
+  --te-line: #d9e2de;
+  --te-accent: #2d6a61;        /* deep teal, light backgrounds: 5.9:1 on soft white, 5.4:1 on sage, 6.3:1 under white text */
+  --te-accent-dark: #22524b;   /* hover on light: 8.3:1 */
+  --te-accent-light: #a8cfc3;  /* sea glass, dark backgrounds: 10.2:1 on navy */
+  --te-accent-light-hover: #c6e1d8;
+  --te-accent-tint: #dcebe6;   /* selection, status badges */
+  --te-glow: rgba(168, 207, 195, .10);
+  --te-navbar: rgba(247, 248, 246, .94);
   --te-on-dark: #d2d9e2;
   --te-on-dark-muted: #9fadbe;
   --te-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -30,15 +35,16 @@ a:hover { color: var(--te-accent-dark); }
 .btn-outline-primary:hover, .btn-outline-primary:focus { background: var(--te-accent); border-color: var(--te-accent); color: #fff; }
 .article-metadata, .article-metadata a, .pub-publication { color: var(--te-muted); }
 .card-simple, .card { background: #fff; border-color: var(--te-line); }
-::selection { background: #f2d3c1; color: var(--te-ink); }
+::selection { background: var(--te-accent-tint); color: var(--te-ink); }
 
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 2000; background: #fff; color: var(--te-accent-dark); padding: .6rem 1rem; border: 2px solid var(--te-accent); }
 .skip-link:focus { left: 1rem; top: .5rem; }
-a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible { outline: 3px solid #f0b429; outline-offset: 3px; box-shadow: none; }
+a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible { outline: 3px solid var(--te-accent); outline-offset: 3px; box-shadow: none; }
+.te-dark a:focus-visible, .te-dark .te-btn:focus-visible, .te-dark button:focus-visible, .page-footer a:focus-visible { outline-color: var(--te-accent-light); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 
 /* ---------- Navigation */
-.navbar { background: rgba(251, 249, 245, .94) !important; border-bottom: 1px solid var(--te-line); box-shadow: none !important; backdrop-filter: saturate(140%) blur(8px); }
+.navbar { background: var(--te-navbar) !important; border-bottom: 1px solid var(--te-line); box-shadow: none !important; backdrop-filter: saturate(140%) blur(8px); }
 .navbar .navbar-brand { font-size: 1.45rem; font-weight: 600; color: var(--te-ink) !important; }
 .navbar-light .navbar-nav .nav-link { font-family: var(--te-sans); font-weight: 500; font-size: .93rem; color: var(--te-text); position: relative; }
 .navbar-light .navbar-nav .nav-link:hover { color: var(--te-accent); }
@@ -89,14 +95,17 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 .te-dark a:not(.te-btn):hover { color: #fff; }
 .te-dark .te-eyebrow { color: var(--te-on-dark-muted); }
 .te-dark .te-eyebrow span { color: var(--te-accent-light); }
+.te-dark .te-btn-primary { background: var(--te-accent-light); color: var(--te-ink) !important; }
+.te-dark .te-btn-primary:hover { background: var(--te-accent-light-hover); }
+.te-dark .te-btn-ghost:hover { border-color: var(--te-accent-light); }
 
 /* ---------- Hero */
 .te-hero { padding: 96px 0 0; position: relative; overflow: hidden;
-  background: radial-gradient(900px 520px at 88% 8%, rgba(234, 163, 122, .16), transparent 62%),
+  background: radial-gradient(900px 520px at 88% 8%, var(--te-glow), transparent 62%),
               radial-gradient(700px 500px at 0% 100%, rgba(80, 120, 170, .18), transparent 60%), var(--te-ink); }
 .te-hero .te-name { font-size: .8rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--te-accent-light); margin-bottom: 1.25rem; }
 .te-hero h1 { font-size: clamp(2.6rem, 5.6vw, 4.6rem); line-height: 1.03; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 1.6rem; max-width: 13ch; }
-.te-hero h1 em { font-style: normal; color: var(--te-accent-light); }
+.te-hero h1 em { font-style: normal !important; color: var(--te-accent-light); }
 .te-hero .te-lede { font-size: 1.2rem; color: var(--te-on-dark); max-width: 34em; }
 .te-hero .te-role { color: var(--te-on-dark-muted); font-size: .95rem; margin: 1.5rem 0 2rem; }
 .te-hero .te-cv { display: inline-block; margin-top: .6rem; font-size: .92rem; font-weight: 500; }
@@ -180,9 +189,9 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 .te-page h3 { font-size: 1.25rem; margin-top: 1.5rem; }
 .te-page .te-lede { font-size: 1.2rem; }
 .te-page .te-grid { margin-top: 1.5rem; }
-.te-status { display: inline-block; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; padding: .2rem .55rem; border-radius: 2px; background: #f6e1d4; color: var(--te-accent-dark); vertical-align: middle; }
+.te-status { display: inline-block; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; padding: .2rem .55rem; border-radius: 2px; background: var(--te-accent-tint); color: var(--te-accent-dark); vertical-align: middle; }
 .te-status.te-done { background: #e7e9ec; color: #4a5563; }
-.te-facts { background: #fff; border: 1px solid var(--te-line); border-left: 3px solid var(--te-accent); padding: 1.4rem 1.6rem; margin: 2rem 0 2.5rem; }
+.te-facts { background: var(--te-paper-2); border: 1px solid var(--te-line); border-left: 3px solid var(--te-accent); padding: 1.4rem 1.6rem; margin: 2rem 0 2.5rem; }
 .te-facts dl { display: grid; grid-template-columns: max-content 1fr; gap: .55rem 1.75rem; margin: 0; }
 .te-facts dt { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--te-muted); padding-top: .2rem; }
 .te-facts dd { margin: 0; }
@@ -192,6 +201,21 @@ a:focus-visible, .btn:focus-visible, .te-btn:focus-visible, button:focus-visible
 .te-list h3 { margin-top: 0; }
 .te-list h3 a { color: var(--te-ink); text-decoration: none; }
 .te-list h3 a:hover { color: var(--te-accent); }
-.te-bio { background: #fff; border: 1px solid var(--te-line); border-left: 3px solid var(--te-accent); padding: 1.4rem 1.6rem; }
+.te-bio { background: var(--te-paper-2); border: 1px solid var(--te-line); border-left: 3px solid var(--te-accent); padding: 1.4rem 1.6rem; }
 .te-bio p:last-child { margin-bottom: 0; }
 .page-footer .powered-by:empty { display: none; } .page-footer .site-footer { padding: 1.5rem 0; }
+
+/* Form controls don't inherit fonts by default */
+input, select, textarea, button, .form-control { font-family: var(--te-sans); }
+
+/* ---------- Theme (Wowchemy/Bootstrap) primary blue mapped to the palette */
+a:focus, .article-metadata a:hover, .home-section.light a, .btn-link, .text-primary, .docs-toggle,
+#TableOfContents li a:hover, #TableOfContents li a.active, .toc-top li a:hover, .anchorjs-link:hover { color: var(--te-accent) !important; }
+.tag-cloud a:hover, .tag-cloud a:focus, .anchorjs-link { color: var(--te-accent-dark); }
+.page-link { color: var(--te-accent); }
+.page-item.active .page-link, .badge-primary, .bg-primary, .nav-pills .nav-link.active, .dropdown-item.active, .dropdown-item:active, .list-group-item.active,
+.custom-control-input:checked ~ .custom-control-label::before { background-color: var(--te-accent) !important; border-color: var(--te-accent) !important; color: #fff; }
+.border-primary { border-color: var(--te-accent) !important; }
+.form-control:focus, .docs-search .form-control:focus { border-color: var(--te-accent); box-shadow: 0 0 0 3px var(--te-accent-tint); }
+.btn-primary:focus, .btn-outline-primary:focus { box-shadow: 0 0 0 3px var(--te-accent-tint); }
+.btn-primary:not(:disabled):not(.disabled):active, .btn-outline-primary:not(:disabled):not(.disabled):active { background-color: var(--te-accent-dark); border-color: var(--te-accent-dark); }
